@@ -1,7 +1,7 @@
 # PARADIGMAS DE PROGRAMACIÓN
 ![](https://sciling.com/wp/wp-content/uploads/2017/10/programmer-1835333_640.png)
 ## ¿Que es un Paradigma de Programación?
-### Un paradigma de programación es simplemente un modelo o manera de pensar que tienen los programadores, a través del tiempo la comunidad de programadores han ido creando reglas, principios y conceptos para la resolución de un problema que permitan realizar programar o aplicaciones.
+### Un paradigma de programación es simplemente un modelo o manera de pensar que tienen los programadores, a través del tiempo la comunidad de programadores han ido creando reglas, principios y conceptos para la resolución de un problema que permitan realizar programas o aplicaciones.
 --------------------------------------------------------------------------------------------------------------------------
 ## Los tipos de Paradigmas de Programación se clasifican en:
 ### * _Paradigma Imperativo o por procedimientos_
