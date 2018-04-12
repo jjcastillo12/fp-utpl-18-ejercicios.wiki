@@ -20,7 +20,7 @@
 ### El paradigma funcional logra su trabajo trasladando las funciones matemáticas a la programación, es cuando se realiza alguna operación complicada utilizando funciones.
 --------------------------------------------------------------------------------------------------------------------------
 ## 4. _Paradigma lógico._
-### Utiliza la lógica matemática, que es considerada la manera mas sencilla para el intelecto humano de expresar formalmente problemas complejos reslviendolos mediante reglas e hipótesis. 
+### Utiliza la lógica matemática, que es considerada la manera mas sencilla para el intelecto humano de expresar formalmente problemas complejos resolviendolos mediante reglas e hipótesis. 
 ### Un ejemplo de este paradigma es la inteligencia artificial que esta programada de forma lógica 
 --------------------------------------------------------------------------------------------------------------------------
 ## 5. _Paradigma Dinámico._
